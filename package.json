@@ -1,0 +1,7 @@
+{
+  "name": "sleeper-connector",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Claude custom connector (MCP server) for public Sleeper fantasy football data",
+  "engines": { "node": ">=18" }
+}
